@@ -1,0 +1,118 @@
+month_date,industry_code,industry,employment,quarter_avg_weekly_wage_usd
+2023-01-01,10,All private industries,39383,1065
+2023-01-01,721,Accommodation,8428,1012
+2023-01-01,722,Food services and drinking places,7857,801
+2023-02-01,10,All private industries,39720,1065
+2023-02-01,721,Accommodation,8523,1012
+2023-02-01,722,Food services and drinking places,7920,801
+2023-03-01,10,All private industries,40112,1065
+2023-03-01,721,Accommodation,8569,1012
+2023-03-01,722,Food services and drinking places,8035,801
+2023-04-01,10,All private industries,40079,1017
+2023-04-01,721,Accommodation,8663,988
+2023-04-01,722,Food services and drinking places,7922,764
+2023-05-01,10,All private industries,39763,1017
+2023-05-01,721,Accommodation,8378,988
+2023-05-01,722,Food services and drinking places,7860,764
+2023-06-01,10,All private industries,39829,1017
+2023-06-01,721,Accommodation,8374,988
+2023-06-01,722,Food services and drinking places,7879,764
+2023-07-01,10,All private industries,39517,1007
+2023-07-01,721,Accommodation,8256,896
+2023-07-01,722,Food services and drinking places,7780,744
+2023-08-01,10,All private industries,39235,1007
+2023-08-01,721,Accommodation,8127,896
+2023-08-01,722,Food services and drinking places,7763,744
+2023-09-01,10,All private industries,38438,1007
+2023-09-01,721,Accommodation,8128,896
+2023-09-01,722,Food services and drinking places,7110,744
+2023-10-01,10,All private industries,39105,1087
+2023-10-01,721,Accommodation,8077,974
+2023-10-01,722,Food services and drinking places,7403,719
+2023-11-01,10,All private industries,40271,1087
+2023-11-01,721,Accommodation,8698,974
+2023-11-01,722,Food services and drinking places,7680,719
+2023-12-01,10,All private industries,40781,1087
+2023-12-01,721,Accommodation,8819,974
+2023-12-01,722,Food services and drinking places,7870,719
+2024-01-01,10,All private industries,40761,1100
+2024-01-01,721,Accommodation,8922,1022
+2024-01-01,722,Food services and drinking places,8187,813
+2024-02-01,10,All private industries,41203,1100
+2024-02-01,721,Accommodation,9098,1022
+2024-02-01,722,Food services and drinking places,8214,813
+2024-03-01,10,All private industries,41653,1100
+2024-03-01,721,Accommodation,9116,1022
+2024-03-01,722,Food services and drinking places,8409,813
+2024-04-01,10,All private industries,41558,1050
+2024-04-01,721,Accommodation,9091,988
+2024-04-01,722,Food services and drinking places,8343,783
+2024-05-01,10,All private industries,41417,1050
+2024-05-01,721,Accommodation,9025,988
+2024-05-01,722,Food services and drinking places,8316,783
+2024-06-01,10,All private industries,40976,1050
+2024-06-01,721,Accommodation,8983,988
+2024-06-01,722,Food services and drinking places,8206,783
+2024-07-01,10,All private industries,40625,1063
+2024-07-01,721,Accommodation,8754,916
+2024-07-01,722,Food services and drinking places,8047,755
+2024-08-01,10,All private industries,40406,1063
+2024-08-01,721,Accommodation,8634,916
+2024-08-01,722,Food services and drinking places,7875,755
+2024-09-01,10,All private industries,39254,1063
+2024-09-01,721,Accommodation,8504,916
+2024-09-01,722,Food services and drinking places,7208,755
+2024-10-01,10,All private industries,39618,1092
+2024-10-01,721,Accommodation,8575,983
+2024-10-01,722,Food services and drinking places,7538,736
+2024-11-01,10,All private industries,41061,1092
+2024-11-01,721,Accommodation,9079,983
+2024-11-01,722,Food services and drinking places,7876,736
+2024-12-01,10,All private industries,41742,1092
+2024-12-01,721,Accommodation,9341,983
+2024-12-01,722,Food services and drinking places,8135,736
+2025-01-01,10,All private industries,41483,1172
+2025-01-01,721,Accommodation,8973,1003
+2025-01-01,722,Food services and drinking places,8209,818
+2025-02-01,10,All private industries,41901,1172
+2025-02-01,721,Accommodation,9067,1003
+2025-02-01,722,Food services and drinking places,8387,818
+2025-03-01,10,All private industries,42093,1172
+2025-03-01,721,Accommodation,9112,1003
+2025-03-01,722,Food services and drinking places,8527,818
+2025-04-01,10,All private industries,41918,1099
+2025-04-01,721,Accommodation,9067,1028
+2025-04-01,722,Food services and drinking places,8322,805
+2025-05-01,10,All private industries,41626,1099
+2025-05-01,721,Accommodation,8925,1028
+2025-05-01,722,Food services and drinking places,8213,805
+2025-06-01,10,All private industries,41039,1099
+2025-06-01,721,Accommodation,8801,1028
+2025-06-01,722,Food services and drinking places,8046,805
+2025-07-01,10,All private industries,40981,1119
+2025-07-01,721,Accommodation,8747,982
+2025-07-01,722,Food services and drinking places,7991,789
+2025-08-01,10,All private industries,40440,1119
+2025-08-01,721,Accommodation,8556,982
+2025-08-01,722,Food services and drinking places,7828,789
+2025-09-01,10,All private industries,39070,1119
+2025-09-01,721,Accommodation,8289,982
+2025-09-01,722,Food services and drinking places,7244,789
+2025-10-01,10,All private industries,40003,1183
+2025-10-01,721,Accommodation,8442,1066
+2025-10-01,722,Food services and drinking places,7607,772
+2025-11-01,10,All private industries,40861,1183
+2025-11-01,721,Accommodation,8928,1066
+2025-11-01,722,Food services and drinking places,7831,772
+2025-12-01,10,All private industries,41542,1183
+2025-12-01,721,Accommodation,9014,1066
+2025-12-01,722,Food services and drinking places,8117,772
+2026-01-01,10,All private industries,40882,1173
+2026-01-01,721,Accommodation,8862,1117
+2026-01-01,722,Food services and drinking places,8151,873
+2026-02-01,10,All private industries,41078,1173
+2026-02-01,721,Accommodation,8879,1117
+2026-02-01,722,Food services and drinking places,8318,873
+2026-03-01,10,All private industries,41267,1173
+2026-03-01,721,Accommodation,9011,1117
+2026-03-01,722,Food services and drinking places,8410,873
