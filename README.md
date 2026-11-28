@@ -1,7 +1,9 @@
 # Who Can Afford to Work in the Keys?
 ### Hospitality staffing problems and solutions in Islamorada and Monroe County, FL
 
-**Tools:** Python (pandas, matplotlib) · public data from BLS, HUD and FRED · SQL-ready tidy tables
+**Tools:** Python (pandas, matplotlib) · Tableau Public · public data from BLS, HUD and FRED
+
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/brandon.means/viz/IslamoradaHospitalityStaffingWhoCanAffordtoWorkintheKeys/WhoCanAffordtoWorkintheKeysIslamoradaHospitalityStaffing)**
 
 ## The question
 Hotels and restaurants in Islamorada say they can't find or keep staff. Is that because there's more work than ever, because workers are leaving in the slow season, or because workers can't afford to live here? How does the Keys labor market move with Miami-Dade, the big market next door that it competes with for workers? And what can employers actually do about it?
@@ -84,6 +86,7 @@ Many Keys workers live in south Miami-Dade, and Keys employers compete with Miam
 raw/      original downloads (BLS, HUD, FRED, bed tax) for Monroe and Miami-Dade
 clean/    tidy tables produced by the script
 charts/   PNG charts
-scripts/  analysis.py
+tableau/  data file behind the Tableau dashboard
+scripts/  analysis.py (analysis + charts), build_summary_docx.js (Word summary)
 ```
 Run with `python scripts/analysis.py`.
