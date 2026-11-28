@@ -1,0 +1,88 @@
+view,label,sort_order,series,value
+Rent as % of pay,2015,2015,Keys restaurant worker,55.6
+Rent as % of pay,2015,2015,Keys hotel worker,41.4
+Rent as % of pay,2015,2015,30% affordable line,30.0
+Rent as % of pay,2016,2016,Keys restaurant worker,49.4
+Rent as % of pay,2016,2016,Keys hotel worker,37.4
+Rent as % of pay,2016,2016,30% affordable line,30.0
+Rent as % of pay,2017,2017,Keys restaurant worker,57.9
+Rent as % of pay,2017,2017,Keys hotel worker,41.0
+Rent as % of pay,2017,2017,30% affordable line,30.0
+Rent as % of pay,2018,2018,Keys restaurant worker,48.5
+Rent as % of pay,2018,2018,Keys hotel worker,35.0
+Rent as % of pay,2018,2018,30% affordable line,30.0
+Rent as % of pay,2019,2019,Keys restaurant worker,50.6
+Rent as % of pay,2019,2019,Keys hotel worker,38.3
+Rent as % of pay,2019,2019,30% affordable line,30.0
+Rent as % of pay,2020,2020,Keys restaurant worker,52.3
+Rent as % of pay,2020,2020,Keys hotel worker,39.5
+Rent as % of pay,2020,2020,30% affordable line,30.0
+Rent as % of pay,2021,2021,Keys restaurant worker,43.4
+Rent as % of pay,2021,2021,Keys hotel worker,34.8
+Rent as % of pay,2021,2021,30% affordable line,30.0
+Rent as % of pay,2022,2022,Keys restaurant worker,42.7
+Rent as % of pay,2022,2022,Keys hotel worker,31.4
+Rent as % of pay,2022,2022,30% affordable line,30.0
+Rent as % of pay,2023,2023,Keys restaurant worker,48.7
+Rent as % of pay,2023,2023,Keys hotel worker,37.8
+Rent as % of pay,2023,2023,30% affordable line,30.0
+Rent as % of pay,2024,2024,Keys restaurant worker,52.1
+Rent as % of pay,2024,2024,Keys hotel worker,40.6
+Rent as % of pay,2024,2024,30% affordable line,30.0
+Rent as % of pay,2025,2025,Keys restaurant worker,55.4
+Rent as % of pay,2025,2025,Keys hotel worker,42.7
+Rent as % of pay,2025,2025,30% affordable line,30.0
+Seasonal swing: Hotels,01 Jan,1,Florida Keys,2.9
+Seasonal swing: Hotels,02 Feb,2,Florida Keys,3.6
+Seasonal swing: Hotels,03 Mar,3,Florida Keys,4.0
+Seasonal swing: Hotels,04 Apr,4,Florida Keys,3.2
+Seasonal swing: Hotels,05 May,5,Florida Keys,1.6
+Seasonal swing: Hotels,06 Jun,6,Florida Keys,0.2
+Seasonal swing: Hotels,07 Jul,7,Florida Keys,-1.3
+Seasonal swing: Hotels,08 Aug,8,Florida Keys,-2.7
+Seasonal swing: Hotels,09 Sep,9,Florida Keys,-4.7
+Seasonal swing: Hotels,10 Oct,10,Florida Keys,-4.9
+Seasonal swing: Hotels,11 Nov,11,Florida Keys,0.2
+Seasonal swing: Hotels,12 Dec,12,Florida Keys,3.8
+Seasonal swing: Hotels,01 Jan,1,Miami-Dade,0.9
+Seasonal swing: Hotels,02 Feb,2,Miami-Dade,2.1
+Seasonal swing: Hotels,03 Mar,3,Miami-Dade,2.6
+Seasonal swing: Hotels,04 Apr,4,Miami-Dade,2.2
+Seasonal swing: Hotels,05 May,5,Miami-Dade,1.5
+Seasonal swing: Hotels,06 Jun,6,Miami-Dade,0.3
+Seasonal swing: Hotels,07 Jul,7,Miami-Dade,-1.0
+Seasonal swing: Hotels,08 Aug,8,Miami-Dade,-1.9
+Seasonal swing: Hotels,09 Sep,9,Miami-Dade,-2.5
+Seasonal swing: Hotels,10 Oct,10,Miami-Dade,-1.8
+Seasonal swing: Hotels,11 Nov,11,Miami-Dade,0.3
+Seasonal swing: Hotels,12 Dec,12,Miami-Dade,1.8
+Seasonal swing: Restaurants,01 Jan,1,Florida Keys,2.1
+Seasonal swing: Restaurants,02 Feb,2,Florida Keys,3.6
+Seasonal swing: Restaurants,03 Mar,3,Florida Keys,5.2
+Seasonal swing: Restaurants,04 Apr,4,Florida Keys,3.8
+Seasonal swing: Restaurants,05 May,5,Florida Keys,2.5
+Seasonal swing: Restaurants,06 Jun,6,Florida Keys,0.9
+Seasonal swing: Restaurants,07 Jul,7,Florida Keys,-0.1
+Seasonal swing: Restaurants,08 Aug,8,Florida Keys,-1.2
+Seasonal swing: Restaurants,09 Sep,9,Florida Keys,-8.1
+Seasonal swing: Restaurants,10 Oct,10,Florida Keys,-4.6
+Seasonal swing: Restaurants,11 Nov,11,Florida Keys,-1.3
+Seasonal swing: Restaurants,12 Dec,12,Florida Keys,1.2
+Seasonal swing: Restaurants,01 Jan,1,Miami-Dade,-0.0
+Seasonal swing: Restaurants,02 Feb,2,Miami-Dade,1.5
+Seasonal swing: Restaurants,03 Mar,3,Miami-Dade,2.2
+Seasonal swing: Restaurants,04 Apr,4,Miami-Dade,2.2
+Seasonal swing: Restaurants,05 May,5,Miami-Dade,1.7
+Seasonal swing: Restaurants,06 Jun,6,Miami-Dade,-0.2
+Seasonal swing: Restaurants,07 Jul,7,Miami-Dade,-1.6
+Seasonal swing: Restaurants,08 Aug,8,Miami-Dade,-1.6
+Seasonal swing: Restaurants,09 Sep,9,Miami-Dade,-1.6
+Seasonal swing: Restaurants,10 Oct,10,Miami-Dade,-1.0
+Seasonal swing: Restaurants,11 Nov,11,Miami-Dade,0.7
+Seasonal swing: Restaurants,12 Dec,12,Miami-Dade,1.5
+Pay and rent growth 2019-2025,1. Hotel pay,1,Florida Keys,37.6
+Pay and rent growth 2019-2025,1. Hotel pay,1,Miami-Dade,46.6
+Pay and rent growth 2019-2025,2. Restaurant pay,2,Florida Keys,39.9
+Pay and rent growth 2019-2025,2. Restaurant pay,2,Miami-Dade,52.4
+Pay and rent growth 2019-2025,3. 1-bedroom rent,3,Florida Keys,53.5
+Pay and rent growth 2019-2025,3. 1-bedroom rent,3,Miami-Dade,65.5
