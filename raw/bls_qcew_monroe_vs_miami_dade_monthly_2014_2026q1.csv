@@ -1,0 +1,883 @@
+month_date,county,industry_code,industry,employment,quarter_avg_weekly_wage_usd
+2014-01-01,Miami-Dade,10,All private industries,894012,934
+2014-02-01,Miami-Dade,10,All private industries,900054,934
+2014-03-01,Miami-Dade,10,All private industries,903972,934
+2014-04-01,Miami-Dade,10,All private industries,906889,875
+2014-05-01,Miami-Dade,10,All private industries,907767,875
+2014-06-01,Miami-Dade,10,All private industries,905101,875
+2014-07-01,Miami-Dade,10,All private industries,900206,872
+2014-08-01,Miami-Dade,10,All private industries,907930,872
+2014-09-01,Miami-Dade,10,All private industries,912417,872
+2014-10-01,Miami-Dade,10,All private industries,924359,984
+2014-11-01,Miami-Dade,10,All private industries,940069,984
+2014-12-01,Miami-Dade,10,All private industries,946884,984
+2015-01-01,Miami-Dade,10,All private industries,930279,961
+2015-02-01,Miami-Dade,10,All private industries,934221,961
+2015-03-01,Miami-Dade,10,All private industries,939256,961
+2015-04-01,Miami-Dade,10,All private industries,940006,897
+2015-05-01,Miami-Dade,10,All private industries,940174,897
+2015-06-01,Miami-Dade,10,All private industries,938032,897
+2015-07-01,Miami-Dade,10,All private industries,934359,907
+2015-08-01,Miami-Dade,10,All private industries,939764,907
+2015-09-01,Miami-Dade,10,All private industries,941802,907
+2015-10-01,Miami-Dade,10,All private industries,958000,1031
+2015-11-01,Miami-Dade,10,All private industries,972604,1031
+2015-12-01,Miami-Dade,10,All private industries,979676,1031
+2016-01-01,Miami-Dade,10,All private industries,961433,956
+2016-02-01,Miami-Dade,10,All private industries,966164,956
+2016-03-01,Miami-Dade,10,All private industries,969233,956
+2016-04-01,Miami-Dade,10,All private industries,972462,923
+2016-05-01,Miami-Dade,10,All private industries,969674,923
+2016-06-01,Miami-Dade,10,All private industries,963613,923
+2016-07-01,Miami-Dade,10,All private industries,962744,957
+2016-08-01,Miami-Dade,10,All private industries,966960,957
+2016-09-01,Miami-Dade,10,All private industries,970122,957
+2016-10-01,Miami-Dade,10,All private industries,977546,1015
+2016-11-01,Miami-Dade,10,All private industries,989501,1015
+2016-12-01,Miami-Dade,10,All private industries,995215,1015
+2017-01-01,Miami-Dade,10,All private industries,979625,1030
+2017-02-01,Miami-Dade,10,All private industries,983601,1030
+2017-03-01,Miami-Dade,10,All private industries,988046,1030
+2017-04-01,Miami-Dade,10,All private industries,989170,949
+2017-05-01,Miami-Dade,10,All private industries,990020,949
+2017-06-01,Miami-Dade,10,All private industries,986633,949
+2017-07-01,Miami-Dade,10,All private industries,978284,950
+2017-08-01,Miami-Dade,10,All private industries,980815,950
+2017-09-01,Miami-Dade,10,All private industries,955445,950
+2017-10-01,Miami-Dade,10,All private industries,988194,1055
+2017-11-01,Miami-Dade,10,All private industries,1001865,1055
+2017-12-01,Miami-Dade,10,All private industries,1008848,1055
+2018-01-01,Miami-Dade,10,All private industries,993435,1089
+2018-02-01,Miami-Dade,10,All private industries,1002621,1089
+2018-03-01,Miami-Dade,10,All private industries,1005704,1089
+2018-04-01,Miami-Dade,10,All private industries,1003323,977
+2018-05-01,Miami-Dade,10,All private industries,1003004,977
+2018-06-01,Miami-Dade,10,All private industries,999478,977
+2018-07-01,Miami-Dade,10,All private industries,996501,969
+2018-08-01,Miami-Dade,10,All private industries,1003289,969
+2018-09-01,Miami-Dade,10,All private industries,1004264,969
+2018-10-01,Miami-Dade,10,All private industries,1016273,1092
+2018-11-01,Miami-Dade,10,All private industries,1028448,1092
+2018-12-01,Miami-Dade,10,All private industries,1030529,1092
+2019-01-01,Miami-Dade,10,All private industries,1016729,1108
+2019-02-01,Miami-Dade,10,All private industries,1023471,1108
+2019-03-01,Miami-Dade,10,All private industries,1026077,1108
+2019-04-01,Miami-Dade,10,All private industries,1025240,1031
+2019-05-01,Miami-Dade,10,All private industries,1022198,1031
+2019-06-01,Miami-Dade,10,All private industries,1016799,1031
+2019-07-01,Miami-Dade,10,All private industries,1017228,1005
+2019-08-01,Miami-Dade,10,All private industries,1021695,1005
+2019-09-01,Miami-Dade,10,All private industries,1019700,1005
+2019-10-01,Miami-Dade,10,All private industries,1032528,1124
+2019-11-01,Miami-Dade,10,All private industries,1045921,1124
+2019-12-01,Miami-Dade,10,All private industries,1047853,1124
+2020-01-01,Miami-Dade,10,All private industries,1033317,1136
+2020-02-01,Miami-Dade,10,All private industries,1039291,1136
+2020-03-01,Miami-Dade,10,All private industries,1025830,1136
+2020-04-01,Miami-Dade,10,All private industries,847807,1081
+2020-05-01,Miami-Dade,10,All private industries,873843,1081
+2020-06-01,Miami-Dade,10,All private industries,913334,1081
+2020-07-01,Miami-Dade,10,All private industries,903278,1087
+2020-08-01,Miami-Dade,10,All private industries,903279,1087
+2020-09-01,Miami-Dade,10,All private industries,912907,1087
+2020-10-01,Miami-Dade,10,All private industries,936299,1278
+2020-11-01,Miami-Dade,10,All private industries,947784,1278
+2020-12-01,Miami-Dade,10,All private industries,956036,1278
+2021-01-01,Miami-Dade,10,All private industries,950059,1226
+2021-02-01,Miami-Dade,10,All private industries,960169,1226
+2021-03-01,Miami-Dade,10,All private industries,964397,1226
+2021-04-01,Miami-Dade,10,All private industries,973853,1186
+2021-05-01,Miami-Dade,10,All private industries,976389,1186
+2021-06-01,Miami-Dade,10,All private industries,977395,1186
+2021-07-01,Miami-Dade,10,All private industries,988515,1209
+2021-08-01,Miami-Dade,10,All private industries,992096,1209
+2021-09-01,Miami-Dade,10,All private industries,995760,1209
+2021-10-01,Miami-Dade,10,All private industries,1021388,1434
+2021-11-01,Miami-Dade,10,All private industries,1035161,1434
+2021-12-01,Miami-Dade,10,All private industries,1039002,1434
+2022-01-01,Miami-Dade,10,All private industries,1022394,1401
+2022-02-01,Miami-Dade,10,All private industries,1036124,1401
+2022-03-01,Miami-Dade,10,All private industries,1038868,1401
+2022-04-01,Miami-Dade,10,All private industries,1050439,1285
+2022-05-01,Miami-Dade,10,All private industries,1053531,1285
+2022-06-01,Miami-Dade,10,All private industries,1048281,1285
+2022-07-01,Miami-Dade,10,All private industries,1053421,1335
+2022-08-01,Miami-Dade,10,All private industries,1057561,1335
+2022-09-01,Miami-Dade,10,All private industries,1063709,1335
+2022-10-01,Miami-Dade,10,All private industries,1076366,1438
+2022-11-01,Miami-Dade,10,All private industries,1088965,1438
+2022-12-01,Miami-Dade,10,All private industries,1090914,1438
+2023-01-01,Miami-Dade,10,All private industries,1079400,1533
+2023-02-01,Miami-Dade,10,All private industries,1084830,1533
+2023-03-01,Miami-Dade,10,All private industries,1088169,1533
+2023-04-01,Miami-Dade,10,All private industries,1093605,1326
+2023-05-01,Miami-Dade,10,All private industries,1097241,1326
+2023-06-01,Miami-Dade,10,All private industries,1093283,1326
+2023-07-01,Miami-Dade,10,All private industries,1091337,1323
+2023-08-01,Miami-Dade,10,All private industries,1093683,1323
+2023-09-01,Miami-Dade,10,All private industries,1098250,1323
+2023-10-01,Miami-Dade,10,All private industries,1114265,1477
+2023-11-01,Miami-Dade,10,All private industries,1123909,1477
+2023-12-01,Miami-Dade,10,All private industries,1127699,1477
+2024-01-01,Miami-Dade,10,All private industries,1109463,1619
+2024-02-01,Miami-Dade,10,All private industries,1114340,1619
+2024-03-01,Miami-Dade,10,All private industries,1119302,1619
+2024-04-01,Miami-Dade,10,All private industries,1121690,1368
+2024-05-01,Miami-Dade,10,All private industries,1119318,1368
+2024-06-01,Miami-Dade,10,All private industries,1110846,1368
+2024-07-01,Miami-Dade,10,All private industries,1109523,1369
+2024-08-01,Miami-Dade,10,All private industries,1112747,1369
+2024-09-01,Miami-Dade,10,All private industries,1117158,1369
+2024-10-01,Miami-Dade,10,All private industries,1123620,1565
+2024-11-01,Miami-Dade,10,All private industries,1138187,1565
+2024-12-01,Miami-Dade,10,All private industries,1139425,1565
+2025-01-01,Miami-Dade,10,All private industries,1136211,1736
+2025-02-01,Miami-Dade,10,All private industries,1141587,1736
+2025-03-01,Miami-Dade,10,All private industries,1143542,1736
+2025-04-01,Miami-Dade,10,All private industries,1146627,1421
+2025-05-01,Miami-Dade,10,All private industries,1143658,1421
+2025-06-01,Miami-Dade,10,All private industries,1134406,1421
+2025-07-01,Miami-Dade,10,All private industries,1124414,1453
+2025-08-01,Miami-Dade,10,All private industries,1125264,1453
+2025-09-01,Miami-Dade,10,All private industries,1123903,1453
+2025-10-01,Miami-Dade,10,All private industries,1140055,1647
+2025-11-01,Miami-Dade,10,All private industries,1150390,1647
+2025-12-01,Miami-Dade,10,All private industries,1154462,1647
+2026-01-01,Miami-Dade,10,All private industries,1136500,1816
+2026-02-01,Miami-Dade,10,All private industries,1139022,1816
+2026-03-01,Miami-Dade,10,All private industries,1138952,1816
+2014-01-01,Miami-Dade,721,Accommodation,28777,653
+2014-02-01,Miami-Dade,721,Accommodation,29165,653
+2014-03-01,Miami-Dade,721,Accommodation,29344,653
+2014-04-01,Miami-Dade,721,Accommodation,29203,629
+2014-05-01,Miami-Dade,721,Accommodation,28779,629
+2014-06-01,Miami-Dade,721,Accommodation,28602,629
+2014-07-01,Miami-Dade,721,Accommodation,28033,603
+2014-08-01,Miami-Dade,721,Accommodation,28238,603
+2014-09-01,Miami-Dade,721,Accommodation,28228,603
+2014-10-01,Miami-Dade,721,Accommodation,28899,634
+2014-11-01,Miami-Dade,721,Accommodation,29736,634
+2014-12-01,Miami-Dade,721,Accommodation,30102,634
+2015-01-01,Miami-Dade,721,Accommodation,30426,694
+2015-02-01,Miami-Dade,721,Accommodation,30975,694
+2015-03-01,Miami-Dade,721,Accommodation,31397,694
+2015-04-01,Miami-Dade,721,Accommodation,31017,654
+2015-05-01,Miami-Dade,721,Accommodation,30893,654
+2015-06-01,Miami-Dade,721,Accommodation,30787,654
+2015-07-01,Miami-Dade,721,Accommodation,30328,622
+2015-08-01,Miami-Dade,721,Accommodation,30485,622
+2015-09-01,Miami-Dade,721,Accommodation,30337,622
+2015-10-01,Miami-Dade,721,Accommodation,30871,696
+2015-11-01,Miami-Dade,721,Accommodation,31313,696
+2015-12-01,Miami-Dade,721,Accommodation,31643,696
+2016-01-01,Miami-Dade,721,Accommodation,32275,694
+2016-02-01,Miami-Dade,721,Accommodation,32611,694
+2016-03-01,Miami-Dade,721,Accommodation,32608,694
+2016-04-01,Miami-Dade,721,Accommodation,32445,687
+2016-05-01,Miami-Dade,721,Accommodation,32105,687
+2016-06-01,Miami-Dade,721,Accommodation,31764,687
+2016-07-01,Miami-Dade,721,Accommodation,31813,675
+2016-08-01,Miami-Dade,721,Accommodation,31612,675
+2016-09-01,Miami-Dade,721,Accommodation,31341,675
+2016-10-01,Miami-Dade,721,Accommodation,31721,665
+2016-11-01,Miami-Dade,721,Accommodation,32039,665
+2016-12-01,Miami-Dade,721,Accommodation,32379,665
+2017-01-01,Miami-Dade,721,Accommodation,32218,733
+2017-02-01,Miami-Dade,721,Accommodation,32316,733
+2017-03-01,Miami-Dade,721,Accommodation,32508,733
+2017-04-01,Miami-Dade,721,Accommodation,32280,694
+2017-05-01,Miami-Dade,721,Accommodation,32168,694
+2017-06-01,Miami-Dade,721,Accommodation,31855,694
+2017-07-01,Miami-Dade,721,Accommodation,31637,647
+2017-08-01,Miami-Dade,721,Accommodation,31252,647
+2017-09-01,Miami-Dade,721,Accommodation,30581,647
+2017-10-01,Miami-Dade,721,Accommodation,30669,690
+2017-11-01,Miami-Dade,721,Accommodation,30814,690
+2017-12-01,Miami-Dade,721,Accommodation,30924,690
+2018-01-01,Miami-Dade,721,Accommodation,30545,803
+2018-02-01,Miami-Dade,721,Accommodation,31030,803
+2018-03-01,Miami-Dade,721,Accommodation,31152,803
+2018-04-01,Miami-Dade,721,Accommodation,31051,728
+2018-05-01,Miami-Dade,721,Accommodation,30911,728
+2018-06-01,Miami-Dade,721,Accommodation,30680,728
+2018-07-01,Miami-Dade,721,Accommodation,31046,675
+2018-08-01,Miami-Dade,721,Accommodation,30801,675
+2018-09-01,Miami-Dade,721,Accommodation,30800,675
+2018-10-01,Miami-Dade,721,Accommodation,30530,732
+2018-11-01,Miami-Dade,721,Accommodation,30856,732
+2018-12-01,Miami-Dade,721,Accommodation,31344,732
+2019-01-01,Miami-Dade,721,Accommodation,32519,786
+2019-02-01,Miami-Dade,721,Accommodation,33014,786
+2019-03-01,Miami-Dade,721,Accommodation,33166,786
+2019-04-01,Miami-Dade,721,Accommodation,32943,751
+2019-05-01,Miami-Dade,721,Accommodation,32866,751
+2019-06-01,Miami-Dade,721,Accommodation,32730,751
+2019-07-01,Miami-Dade,721,Accommodation,32424,686
+2019-08-01,Miami-Dade,721,Accommodation,32140,686
+2019-09-01,Miami-Dade,721,Accommodation,31758,686
+2019-10-01,Miami-Dade,721,Accommodation,32009,748
+2019-11-01,Miami-Dade,721,Accommodation,32312,748
+2019-12-01,Miami-Dade,721,Accommodation,32698,748
+2020-01-01,Miami-Dade,721,Accommodation,32825,811
+2020-02-01,Miami-Dade,721,Accommodation,32929,811
+2020-03-01,Miami-Dade,721,Accommodation,32961,811
+2020-04-01,Miami-Dade,721,Accommodation,12674,701
+2020-05-01,Miami-Dade,721,Accommodation,11628,701
+2020-06-01,Miami-Dade,721,Accommodation,15409,701
+2020-07-01,Miami-Dade,721,Accommodation,15048,693
+2020-08-01,Miami-Dade,721,Accommodation,14097,693
+2020-09-01,Miami-Dade,721,Accommodation,14647,693
+2020-10-01,Miami-Dade,721,Accommodation,15574,883
+2020-11-01,Miami-Dade,721,Accommodation,16339,883
+2020-12-01,Miami-Dade,721,Accommodation,17171,883
+2021-01-01,Miami-Dade,721,Accommodation,17421,805
+2021-02-01,Miami-Dade,721,Accommodation,18308,805
+2021-03-01,Miami-Dade,721,Accommodation,19223,805
+2021-04-01,Miami-Dade,721,Accommodation,20399,891
+2021-05-01,Miami-Dade,721,Accommodation,21094,891
+2021-06-01,Miami-Dade,721,Accommodation,21586,891
+2021-07-01,Miami-Dade,721,Accommodation,22417,879
+2021-08-01,Miami-Dade,721,Accommodation,22555,879
+2021-09-01,Miami-Dade,721,Accommodation,22611,879
+2021-10-01,Miami-Dade,721,Accommodation,23130,1002
+2021-11-01,Miami-Dade,721,Accommodation,23768,1002
+2021-12-01,Miami-Dade,721,Accommodation,24255,1002
+2022-01-01,Miami-Dade,721,Accommodation,23865,1014
+2022-02-01,Miami-Dade,721,Accommodation,24227,1014
+2022-03-01,Miami-Dade,721,Accommodation,24841,1014
+2022-04-01,Miami-Dade,721,Accommodation,25201,994
+2022-05-01,Miami-Dade,721,Accommodation,25432,994
+2022-06-01,Miami-Dade,721,Accommodation,25314,994
+2022-07-01,Miami-Dade,721,Accommodation,25375,965
+2022-08-01,Miami-Dade,721,Accommodation,25610,965
+2022-09-01,Miami-Dade,721,Accommodation,25639,965
+2022-10-01,Miami-Dade,721,Accommodation,26106,993
+2022-11-01,Miami-Dade,721,Accommodation,26488,993
+2022-12-01,Miami-Dade,721,Accommodation,26612,993
+2023-01-01,Miami-Dade,721,Accommodation,27147,1146
+2023-02-01,Miami-Dade,721,Accommodation,27852,1146
+2023-03-01,Miami-Dade,721,Accommodation,28194,1146
+2023-04-01,Miami-Dade,721,Accommodation,28443,1000
+2023-05-01,Miami-Dade,721,Accommodation,28483,1000
+2023-06-01,Miami-Dade,721,Accommodation,28496,1000
+2023-07-01,Miami-Dade,721,Accommodation,28372,937
+2023-08-01,Miami-Dade,721,Accommodation,28030,937
+2023-09-01,Miami-Dade,721,Accommodation,28178,937
+2023-10-01,Miami-Dade,721,Accommodation,28343,1016
+2023-11-01,Miami-Dade,721,Accommodation,28993,1016
+2023-12-01,Miami-Dade,721,Accommodation,29235,1016
+2024-01-01,Miami-Dade,721,Accommodation,29394,1134
+2024-02-01,Miami-Dade,721,Accommodation,29877,1134
+2024-03-01,Miami-Dade,721,Accommodation,29960,1134
+2024-04-01,Miami-Dade,721,Accommodation,30134,1036
+2024-05-01,Miami-Dade,721,Accommodation,29982,1036
+2024-06-01,Miami-Dade,721,Accommodation,29688,1036
+2024-07-01,Miami-Dade,721,Accommodation,29289,960
+2024-08-01,Miami-Dade,721,Accommodation,29034,960
+2024-09-01,Miami-Dade,721,Accommodation,29062,960
+2024-10-01,Miami-Dade,721,Accommodation,29229,1032
+2024-11-01,Miami-Dade,721,Accommodation,29937,1032
+2024-12-01,Miami-Dade,721,Accommodation,30276,1032
+2025-01-01,Miami-Dade,721,Accommodation,30855,1171
+2025-02-01,Miami-Dade,721,Accommodation,31166,1171
+2025-03-01,Miami-Dade,721,Accommodation,31425,1171
+2025-04-01,Miami-Dade,721,Accommodation,31245,1090
+2025-05-01,Miami-Dade,721,Accommodation,31034,1090
+2025-06-01,Miami-Dade,721,Accommodation,30032,1090
+2025-07-01,Miami-Dade,721,Accommodation,29208,1014
+2025-08-01,Miami-Dade,721,Accommodation,28355,1014
+2025-09-01,Miami-Dade,721,Accommodation,28164,1014
+2025-10-01,Miami-Dade,721,Accommodation,28410,1094
+2025-11-01,Miami-Dade,721,Accommodation,29042,1094
+2025-12-01,Miami-Dade,721,Accommodation,29180,1094
+2026-01-01,Miami-Dade,721,Accommodation,28972,1202
+2026-02-01,Miami-Dade,721,Accommodation,29247,1202
+2026-03-01,Miami-Dade,721,Accommodation,29400,1202
+2014-01-01,Miami-Dade,722,Food services and drinking places,84162,420
+2014-02-01,Miami-Dade,722,Food services and drinking places,85537,420
+2014-03-01,Miami-Dade,722,Food services and drinking places,87047,420
+2014-04-01,Miami-Dade,722,Food services and drinking places,86846,416
+2014-05-01,Miami-Dade,722,Food services and drinking places,86774,416
+2014-06-01,Miami-Dade,722,Food services and drinking places,86602,416
+2014-07-01,Miami-Dade,722,Food services and drinking places,84917,403
+2014-08-01,Miami-Dade,722,Food services and drinking places,84581,403
+2014-09-01,Miami-Dade,722,Food services and drinking places,85395,403
+2014-10-01,Miami-Dade,722,Food services and drinking places,86204,420
+2014-11-01,Miami-Dade,722,Food services and drinking places,87438,420
+2014-12-01,Miami-Dade,722,Food services and drinking places,87961,420
+2015-01-01,Miami-Dade,722,Food services and drinking places,86715,432
+2015-02-01,Miami-Dade,722,Food services and drinking places,87834,432
+2015-03-01,Miami-Dade,722,Food services and drinking places,88481,432
+2015-04-01,Miami-Dade,722,Food services and drinking places,89724,429
+2015-05-01,Miami-Dade,722,Food services and drinking places,88672,429
+2015-06-01,Miami-Dade,722,Food services and drinking places,88134,429
+2015-07-01,Miami-Dade,722,Food services and drinking places,87354,420
+2015-08-01,Miami-Dade,722,Food services and drinking places,87494,420
+2015-09-01,Miami-Dade,722,Food services and drinking places,86991,420
+2015-10-01,Miami-Dade,722,Food services and drinking places,89132,444
+2015-11-01,Miami-Dade,722,Food services and drinking places,90384,444
+2015-12-01,Miami-Dade,722,Food services and drinking places,91817,444
+2016-01-01,Miami-Dade,722,Food services and drinking places,91173,441
+2016-02-01,Miami-Dade,722,Food services and drinking places,93146,441
+2016-03-01,Miami-Dade,722,Food services and drinking places,94033,441
+2016-04-01,Miami-Dade,722,Food services and drinking places,94300,438
+2016-05-01,Miami-Dade,722,Food services and drinking places,93848,438
+2016-06-01,Miami-Dade,722,Food services and drinking places,92380,438
+2016-07-01,Miami-Dade,722,Food services and drinking places,91388,445
+2016-08-01,Miami-Dade,722,Food services and drinking places,91299,445
+2016-09-01,Miami-Dade,722,Food services and drinking places,92065,445
+2016-10-01,Miami-Dade,722,Food services and drinking places,92223,440
+2016-11-01,Miami-Dade,722,Food services and drinking places,92687,440
+2016-12-01,Miami-Dade,722,Food services and drinking places,93465,440
+2017-01-01,Miami-Dade,722,Food services and drinking places,92003,460
+2017-02-01,Miami-Dade,722,Food services and drinking places,93663,460
+2017-03-01,Miami-Dade,722,Food services and drinking places,94859,460
+2017-04-01,Miami-Dade,722,Food services and drinking places,95498,454
+2017-05-01,Miami-Dade,722,Food services and drinking places,95581,454
+2017-06-01,Miami-Dade,722,Food services and drinking places,94824,454
+2017-07-01,Miami-Dade,722,Food services and drinking places,93062,434
+2017-08-01,Miami-Dade,722,Food services and drinking places,93287,434
+2017-09-01,Miami-Dade,722,Food services and drinking places,87931,434
+2017-10-01,Miami-Dade,722,Food services and drinking places,92561,491
+2017-11-01,Miami-Dade,722,Food services and drinking places,93689,491
+2017-12-01,Miami-Dade,722,Food services and drinking places,93948,491
+2018-01-01,Miami-Dade,722,Food services and drinking places,93900,497
+2018-02-01,Miami-Dade,722,Food services and drinking places,96507,497
+2018-03-01,Miami-Dade,722,Food services and drinking places,97054,497
+2018-04-01,Miami-Dade,722,Food services and drinking places,95948,480
+2018-05-01,Miami-Dade,722,Food services and drinking places,95842,480
+2018-06-01,Miami-Dade,722,Food services and drinking places,94370,480
+2018-07-01,Miami-Dade,722,Food services and drinking places,93228,468
+2018-08-01,Miami-Dade,722,Food services and drinking places,94468,468
+2018-09-01,Miami-Dade,722,Food services and drinking places,93315,468
+2018-10-01,Miami-Dade,722,Food services and drinking places,94952,485
+2018-11-01,Miami-Dade,722,Food services and drinking places,95202,485
+2018-12-01,Miami-Dade,722,Food services and drinking places,94901,485
+2019-01-01,Miami-Dade,722,Food services and drinking places,94844,513
+2019-02-01,Miami-Dade,722,Food services and drinking places,96141,513
+2019-03-01,Miami-Dade,722,Food services and drinking places,96929,513
+2019-04-01,Miami-Dade,722,Food services and drinking places,96618,506
+2019-05-01,Miami-Dade,722,Food services and drinking places,96536,506
+2019-06-01,Miami-Dade,722,Food services and drinking places,94672,506
+2019-07-01,Miami-Dade,722,Food services and drinking places,93345,486
+2019-08-01,Miami-Dade,722,Food services and drinking places,94439,486
+2019-09-01,Miami-Dade,722,Food services and drinking places,94013,486
+2019-10-01,Miami-Dade,722,Food services and drinking places,94832,502
+2019-11-01,Miami-Dade,722,Food services and drinking places,95926,502
+2019-12-01,Miami-Dade,722,Food services and drinking places,95443,502
+2020-01-01,Miami-Dade,722,Food services and drinking places,95874,519
+2020-02-01,Miami-Dade,722,Food services and drinking places,97368,519
+2020-03-01,Miami-Dade,722,Food services and drinking places,93291,519
+2020-04-01,Miami-Dade,722,Food services and drinking places,47652,448
+2020-05-01,Miami-Dade,722,Food services and drinking places,56654,448
+2020-06-01,Miami-Dade,722,Food services and drinking places,69018,448
+2020-07-01,Miami-Dade,722,Food services and drinking places,65545,471
+2020-08-01,Miami-Dade,722,Food services and drinking places,62328,471
+2020-09-01,Miami-Dade,722,Food services and drinking places,66550,471
+2020-10-01,Miami-Dade,722,Food services and drinking places,71680,535
+2020-11-01,Miami-Dade,722,Food services and drinking places,74526,535
+2020-12-01,Miami-Dade,722,Food services and drinking places,76912,535
+2021-01-01,Miami-Dade,722,Food services and drinking places,77746,577
+2021-02-01,Miami-Dade,722,Food services and drinking places,80281,577
+2021-03-01,Miami-Dade,722,Food services and drinking places,81600,577
+2021-04-01,Miami-Dade,722,Food services and drinking places,82754,637
+2021-05-01,Miami-Dade,722,Food services and drinking places,84061,637
+2021-06-01,Miami-Dade,722,Food services and drinking places,85902,637
+2021-07-01,Miami-Dade,722,Food services and drinking places,87775,626
+2021-08-01,Miami-Dade,722,Food services and drinking places,87964,626
+2021-09-01,Miami-Dade,722,Food services and drinking places,87874,626
+2021-10-01,Miami-Dade,722,Food services and drinking places,89517,674
+2021-11-01,Miami-Dade,722,Food services and drinking places,91276,674
+2021-12-01,Miami-Dade,722,Food services and drinking places,91111,674
+2022-01-01,Miami-Dade,722,Food services and drinking places,91240,672
+2022-02-01,Miami-Dade,722,Food services and drinking places,93653,672
+2022-03-01,Miami-Dade,722,Food services and drinking places,94537,672
+2022-04-01,Miami-Dade,722,Food services and drinking places,96095,690
+2022-05-01,Miami-Dade,722,Food services and drinking places,96456,690
+2022-06-01,Miami-Dade,722,Food services and drinking places,94673,690
+2022-07-01,Miami-Dade,722,Food services and drinking places,94383,686
+2022-08-01,Miami-Dade,722,Food services and drinking places,94514,686
+2022-09-01,Miami-Dade,722,Food services and drinking places,95507,686
+2022-10-01,Miami-Dade,722,Food services and drinking places,95472,692
+2022-11-01,Miami-Dade,722,Food services and drinking places,97276,692
+2022-12-01,Miami-Dade,722,Food services and drinking places,97195,692
+2023-01-01,Miami-Dade,722,Food services and drinking places,97978,738
+2023-02-01,Miami-Dade,722,Food services and drinking places,99348,738
+2023-03-01,Miami-Dade,722,Food services and drinking places,100335,738
+2023-04-01,Miami-Dade,722,Food services and drinking places,100202,697
+2023-05-01,Miami-Dade,722,Food services and drinking places,100806,697
+2023-06-01,Miami-Dade,722,Food services and drinking places,99265,697
+2023-07-01,Miami-Dade,722,Food services and drinking places,98061,667
+2023-08-01,Miami-Dade,722,Food services and drinking places,98018,667
+2023-09-01,Miami-Dade,722,Food services and drinking places,98256,667
+2023-10-01,Miami-Dade,722,Food services and drinking places,99573,713
+2023-11-01,Miami-Dade,722,Food services and drinking places,100636,713
+2023-12-01,Miami-Dade,722,Food services and drinking places,101560,713
+2024-01-01,Miami-Dade,722,Food services and drinking places,101885,757
+2024-02-01,Miami-Dade,722,Food services and drinking places,102954,757
+2024-03-01,Miami-Dade,722,Food services and drinking places,104956,757
+2024-04-01,Miami-Dade,722,Food services and drinking places,105342,720
+2024-05-01,Miami-Dade,722,Food services and drinking places,104636,720
+2024-06-01,Miami-Dade,722,Food services and drinking places,102067,720
+2024-07-01,Miami-Dade,722,Food services and drinking places,101083,686
+2024-08-01,Miami-Dade,722,Food services and drinking places,101079,686
+2024-09-01,Miami-Dade,722,Food services and drinking places,101692,686
+2024-10-01,Miami-Dade,722,Food services and drinking places,100457,748
+2024-11-01,Miami-Dade,722,Food services and drinking places,102502,748
+2024-12-01,Miami-Dade,722,Food services and drinking places,103713,748
+2025-01-01,Miami-Dade,722,Food services and drinking places,103862,777
+2025-02-01,Miami-Dade,722,Food services and drinking places,104751,777
+2025-03-01,Miami-Dade,722,Food services and drinking places,105129,777
+2025-04-01,Miami-Dade,722,Food services and drinking places,105402,745
+2025-05-01,Miami-Dade,722,Food services and drinking places,104632,745
+2025-06-01,Miami-Dade,722,Food services and drinking places,102921,745
+2025-07-01,Miami-Dade,722,Food services and drinking places,99583,724
+2025-08-01,Miami-Dade,722,Food services and drinking places,99621,724
+2025-09-01,Miami-Dade,722,Food services and drinking places,99605,724
+2025-10-01,Miami-Dade,722,Food services and drinking places,99977,794
+2025-11-01,Miami-Dade,722,Food services and drinking places,101452,794
+2025-12-01,Miami-Dade,722,Food services and drinking places,101947,794
+2026-01-01,Miami-Dade,722,Food services and drinking places,102625,807
+2026-02-01,Miami-Dade,722,Food services and drinking places,104351,807
+2026-03-01,Miami-Dade,722,Food services and drinking places,104576,807
+2014-01-01,Monroe,10,All private industries,32785,668
+2014-02-01,Monroe,10,All private industries,33270,668
+2014-03-01,Monroe,10,All private industries,33621,668
+2014-04-01,Monroe,10,All private industries,33719,649
+2014-05-01,Monroe,10,All private industries,33276,649
+2014-06-01,Monroe,10,All private industries,33224,649
+2014-07-01,Monroe,10,All private industries,33068,646
+2014-08-01,Monroe,10,All private industries,32961,646
+2014-09-01,Monroe,10,All private industries,32188,646
+2014-10-01,Monroe,10,All private industries,32913,718
+2014-11-01,Monroe,10,All private industries,33601,718
+2014-12-01,Monroe,10,All private industries,34502,718
+2015-01-01,Monroe,10,All private industries,34736,670
+2015-02-01,Monroe,10,All private industries,35328,670
+2015-03-01,Monroe,10,All private industries,35608,670
+2015-04-01,Monroe,10,All private industries,35274,687
+2015-05-01,Monroe,10,All private industries,35142,687
+2015-06-01,Monroe,10,All private industries,35158,687
+2015-07-01,Monroe,10,All private industries,34877,671
+2015-08-01,Monroe,10,All private industries,34816,671
+2015-09-01,Monroe,10,All private industries,34224,671
+2015-10-01,Monroe,10,All private industries,34718,756
+2015-11-01,Monroe,10,All private industries,35414,756
+2015-12-01,Monroe,10,All private industries,35933,756
+2016-01-01,Monroe,10,All private industries,35832,670
+2016-02-01,Monroe,10,All private industries,36130,670
+2016-03-01,Monroe,10,All private industries,36370,670
+2016-04-01,Monroe,10,All private industries,36158,686
+2016-05-01,Monroe,10,All private industries,35919,686
+2016-06-01,Monroe,10,All private industries,35564,686
+2016-07-01,Monroe,10,All private industries,35650,711
+2016-08-01,Monroe,10,All private industries,35755,711
+2016-09-01,Monroe,10,All private industries,35056,711
+2016-10-01,Monroe,10,All private industries,35226,729
+2016-11-01,Monroe,10,All private industries,36002,729
+2016-12-01,Monroe,10,All private industries,36614,729
+2017-01-01,Monroe,10,All private industries,36322,728
+2017-02-01,Monroe,10,All private industries,36526,728
+2017-03-01,Monroe,10,All private industries,36638,728
+2017-04-01,Monroe,10,All private industries,36694,710
+2017-05-01,Monroe,10,All private industries,36361,710
+2017-06-01,Monroe,10,All private industries,36098,710
+2017-07-01,Monroe,10,All private industries,35841,704
+2017-08-01,Monroe,10,All private industries,35529,704
+2017-09-01,Monroe,10,All private industries,28566,704
+2017-10-01,Monroe,10,All private industries,32040,774
+2017-11-01,Monroe,10,All private industries,33263,774
+2017-12-01,Monroe,10,All private industries,34300,774
+2018-01-01,Monroe,10,All private industries,33788,767
+2018-02-01,Monroe,10,All private industries,34211,767
+2018-03-01,Monroe,10,All private industries,34555,767
+2018-04-01,Monroe,10,All private industries,34846,750
+2018-05-01,Monroe,10,All private industries,34761,750
+2018-06-01,Monroe,10,All private industries,34770,750
+2018-07-01,Monroe,10,All private industries,34644,749
+2018-08-01,Monroe,10,All private industries,34469,749
+2018-09-01,Monroe,10,All private industries,33324,749
+2018-10-01,Monroe,10,All private industries,34147,804
+2018-11-01,Monroe,10,All private industries,35018,804
+2018-12-01,Monroe,10,All private industries,35650,804
+2019-01-01,Monroe,10,All private industries,35884,787
+2019-02-01,Monroe,10,All private industries,36258,787
+2019-03-01,Monroe,10,All private industries,36379,787
+2019-04-01,Monroe,10,All private industries,36431,779
+2019-05-01,Monroe,10,All private industries,36147,779
+2019-06-01,Monroe,10,All private industries,35841,779
+2019-07-01,Monroe,10,All private industries,35910,768
+2019-08-01,Monroe,10,All private industries,35730,768
+2019-09-01,Monroe,10,All private industries,34497,768
+2019-10-01,Monroe,10,All private industries,35254,828
+2019-11-01,Monroe,10,All private industries,36106,828
+2019-12-01,Monroe,10,All private industries,36875,828
+2020-01-01,Monroe,10,All private industries,36412,815
+2020-02-01,Monroe,10,All private industries,36701,815
+2020-03-01,Monroe,10,All private industries,36259,815
+2020-04-01,Monroe,10,All private industries,24640,824
+2020-05-01,Monroe,10,All private industries,26823,824
+2020-06-01,Monroe,10,All private industries,31032,824
+2020-07-01,Monroe,10,All private industries,31536,843
+2020-08-01,Monroe,10,All private industries,31518,843
+2020-09-01,Monroe,10,All private industries,31093,843
+2020-10-01,Monroe,10,All private industries,32174,946
+2020-11-01,Monroe,10,All private industries,32600,946
+2020-12-01,Monroe,10,All private industries,33414,946
+2021-01-01,Monroe,10,All private industries,33224,857
+2021-02-01,Monroe,10,All private industries,33875,857
+2021-03-01,Monroe,10,All private industries,34429,857
+2021-04-01,Monroe,10,All private industries,34788,938
+2021-05-01,Monroe,10,All private industries,34835,938
+2021-06-01,Monroe,10,All private industries,35151,938
+2021-07-01,Monroe,10,All private industries,35193,934
+2021-08-01,Monroe,10,All private industries,34821,934
+2021-09-01,Monroe,10,All private industries,34553,934
+2021-10-01,Monroe,10,All private industries,35173,1086
+2021-11-01,Monroe,10,All private industries,36168,1086
+2021-12-01,Monroe,10,All private industries,36636,1086
+2022-01-01,Monroe,10,All private industries,37185,994
+2022-02-01,Monroe,10,All private industries,37858,994
+2022-03-01,Monroe,10,All private industries,38065,994
+2022-04-01,Monroe,10,All private industries,38258,1009
+2022-05-01,Monroe,10,All private industries,37982,1009
+2022-06-01,Monroe,10,All private industries,37733,1009
+2022-07-01,Monroe,10,All private industries,38129,1043
+2022-08-01,Monroe,10,All private industries,37901,1043
+2022-09-01,Monroe,10,All private industries,36995,1043
+2022-10-01,Monroe,10,All private industries,37607,1058
+2022-11-01,Monroe,10,All private industries,38677,1058
+2022-12-01,Monroe,10,All private industries,39215,1058
+2023-01-01,Monroe,10,All private industries,39383,1065
+2023-02-01,Monroe,10,All private industries,39720,1065
+2023-03-01,Monroe,10,All private industries,40112,1065
+2023-04-01,Monroe,10,All private industries,40079,1017
+2023-05-01,Monroe,10,All private industries,39763,1017
+2023-06-01,Monroe,10,All private industries,39829,1017
+2023-07-01,Monroe,10,All private industries,39517,1007
+2023-08-01,Monroe,10,All private industries,39235,1007
+2023-09-01,Monroe,10,All private industries,38438,1007
+2023-10-01,Monroe,10,All private industries,39105,1087
+2023-11-01,Monroe,10,All private industries,40271,1087
+2023-12-01,Monroe,10,All private industries,40781,1087
+2024-01-01,Monroe,10,All private industries,40761,1100
+2024-02-01,Monroe,10,All private industries,41203,1100
+2024-03-01,Monroe,10,All private industries,41653,1100
+2024-04-01,Monroe,10,All private industries,41558,1050
+2024-05-01,Monroe,10,All private industries,41417,1050
+2024-06-01,Monroe,10,All private industries,40976,1050
+2024-07-01,Monroe,10,All private industries,40625,1063
+2024-08-01,Monroe,10,All private industries,40406,1063
+2024-09-01,Monroe,10,All private industries,39254,1063
+2024-10-01,Monroe,10,All private industries,39618,1092
+2024-11-01,Monroe,10,All private industries,41061,1092
+2024-12-01,Monroe,10,All private industries,41742,1092
+2025-01-01,Monroe,10,All private industries,41483,1172
+2025-02-01,Monroe,10,All private industries,41901,1172
+2025-03-01,Monroe,10,All private industries,42093,1172
+2025-04-01,Monroe,10,All private industries,41918,1099
+2025-05-01,Monroe,10,All private industries,41626,1099
+2025-06-01,Monroe,10,All private industries,41039,1099
+2025-07-01,Monroe,10,All private industries,40981,1119
+2025-08-01,Monroe,10,All private industries,40440,1119
+2025-09-01,Monroe,10,All private industries,39070,1119
+2025-10-01,Monroe,10,All private industries,40003,1183
+2025-11-01,Monroe,10,All private industries,40861,1183
+2025-12-01,Monroe,10,All private industries,41542,1183
+2026-01-01,Monroe,10,All private industries,40882,1173
+2026-02-01,Monroe,10,All private industries,41078,1173
+2026-03-01,Monroe,10,All private industries,41267,1173
+2014-01-01,Monroe,721,Accommodation,5723,651
+2014-02-01,Monroe,721,Accommodation,5864,651
+2014-03-01,Monroe,721,Accommodation,5884,651
+2014-04-01,Monroe,721,Accommodation,5808,638
+2014-05-01,Monroe,721,Accommodation,5690,638
+2014-06-01,Monroe,721,Accommodation,5720,638
+2014-07-01,Monroe,721,Accommodation,5658,615
+2014-08-01,Monroe,721,Accommodation,5610,615
+2014-09-01,Monroe,721,Accommodation,5466,615
+2014-10-01,Monroe,721,Accommodation,5826,648
+2014-11-01,Monroe,721,Accommodation,6090,648
+2014-12-01,Monroe,721,Accommodation,6294,648
+2015-01-01,Monroe,721,Accommodation,6414,696
+2015-02-01,Monroe,721,Accommodation,6542,696
+2015-03-01,Monroe,721,Accommodation,6645,696
+2015-04-01,Monroe,721,Accommodation,6523,654
+2015-05-01,Monroe,721,Accommodation,6489,654
+2015-06-01,Monroe,721,Accommodation,6422,654
+2015-07-01,Monroe,721,Accommodation,6407,631
+2015-08-01,Monroe,721,Accommodation,6359,631
+2015-09-01,Monroe,721,Accommodation,6295,631
+2015-10-01,Monroe,721,Accommodation,6152,681
+2015-11-01,Monroe,721,Accommodation,6356,681
+2015-12-01,Monroe,721,Accommodation,6553,681
+2016-01-01,Monroe,721,Accommodation,6644,709
+2016-02-01,Monroe,721,Accommodation,6652,709
+2016-03-01,Monroe,721,Accommodation,6637,709
+2016-04-01,Monroe,721,Accommodation,6585,643
+2016-05-01,Monroe,721,Accommodation,6591,643
+2016-06-01,Monroe,721,Accommodation,6529,643
+2016-07-01,Monroe,721,Accommodation,6511,662
+2016-08-01,Monroe,721,Accommodation,6547,662
+2016-09-01,Monroe,721,Accommodation,6586,662
+2016-10-01,Monroe,721,Accommodation,6508,671
+2016-11-01,Monroe,721,Accommodation,6803,671
+2016-12-01,Monroe,721,Accommodation,6980,671
+2017-01-01,Monroe,721,Accommodation,7079,750
+2017-02-01,Monroe,721,Accommodation,7022,750
+2017-03-01,Monroe,721,Accommodation,7105,750
+2017-04-01,Monroe,721,Accommodation,7054,700
+2017-05-01,Monroe,721,Accommodation,7035,700
+2017-06-01,Monroe,721,Accommodation,6817,700
+2017-07-01,Monroe,721,Accommodation,6828,660
+2017-08-01,Monroe,721,Accommodation,6850,660
+2017-09-01,Monroe,721,Accommodation,6233,660
+2017-10-01,Monroe,721,Accommodation,6187,714
+2017-11-01,Monroe,721,Accommodation,6056,714
+2017-12-01,Monroe,721,Accommodation,6327,714
+2018-01-01,Monroe,721,Accommodation,6100,798
+2018-02-01,Monroe,721,Accommodation,6072,798
+2018-03-01,Monroe,721,Accommodation,6212,798
+2018-04-01,Monroe,721,Accommodation,6221,722
+2018-05-01,Monroe,721,Accommodation,6211,722
+2018-06-01,Monroe,721,Accommodation,6198,722
+2018-07-01,Monroe,721,Accommodation,6071,710
+2018-08-01,Monroe,721,Accommodation,6042,710
+2018-09-01,Monroe,721,Accommodation,5995,710
+2018-10-01,Monroe,721,Accommodation,5991,751
+2018-11-01,Monroe,721,Accommodation,6321,751
+2018-12-01,Monroe,721,Accommodation,6681,751
+2019-01-01,Monroe,721,Accommodation,6897,785
+2019-02-01,Monroe,721,Accommodation,6980,785
+2019-03-01,Monroe,721,Accommodation,7061,785
+2019-04-01,Monroe,721,Accommodation,6948,742
+2019-05-01,Monroe,721,Accommodation,6931,742
+2019-06-01,Monroe,721,Accommodation,6819,742
+2019-07-01,Monroe,721,Accommodation,6773,693
+2019-08-01,Monroe,721,Accommodation,6724,693
+2019-09-01,Monroe,721,Accommodation,6494,693
+2019-10-01,Monroe,721,Accommodation,6347,758
+2019-11-01,Monroe,721,Accommodation,6636,758
+2019-12-01,Monroe,721,Accommodation,7070,758
+2020-01-01,Monroe,721,Accommodation,7068,810
+2020-02-01,Monroe,721,Accommodation,7148,810
+2020-03-01,Monroe,721,Accommodation,7135,810
+2020-04-01,Monroe,721,Accommodation,3186,704
+2020-05-01,Monroe,721,Accommodation,2731,704
+2020-06-01,Monroe,721,Accommodation,4766,704
+2020-07-01,Monroe,721,Accommodation,4999,715
+2020-08-01,Monroe,721,Accommodation,4936,715
+2020-09-01,Monroe,721,Accommodation,4924,715
+2020-10-01,Monroe,721,Accommodation,4905,822
+2020-11-01,Monroe,721,Accommodation,5166,822
+2020-12-01,Monroe,721,Accommodation,5452,822
+2021-01-01,Monroe,721,Accommodation,5434,807
+2021-02-01,Monroe,721,Accommodation,5646,807
+2021-03-01,Monroe,721,Accommodation,5873,807
+2021-04-01,Monroe,721,Accommodation,5934,898
+2021-05-01,Monroe,721,Accommodation,6088,898
+2021-06-01,Monroe,721,Accommodation,6171,898
+2021-07-01,Monroe,721,Accommodation,6177,849
+2021-08-01,Monroe,721,Accommodation,6164,849
+2021-09-01,Monroe,721,Accommodation,6236,849
+2021-10-01,Monroe,721,Accommodation,6283,976
+2021-11-01,Monroe,721,Accommodation,6693,976
+2021-12-01,Monroe,721,Accommodation,6943,976
+2022-01-01,Monroe,721,Accommodation,7645,1003
+2022-02-01,Monroe,721,Accommodation,7842,1003
+2022-03-01,Monroe,721,Accommodation,7857,1003
+2022-04-01,Monroe,721,Accommodation,8020,1015
+2022-05-01,Monroe,721,Accommodation,7820,1015
+2022-06-01,Monroe,721,Accommodation,7712,1015
+2022-07-01,Monroe,721,Accommodation,7810,971
+2022-08-01,Monroe,721,Accommodation,7727,971
+2022-09-01,Monroe,721,Accommodation,7455,971
+2022-10-01,Monroe,721,Accommodation,7458,1003
+2022-11-01,Monroe,721,Accommodation,7949,1003
+2022-12-01,Monroe,721,Accommodation,8063,1003
+2023-01-01,Monroe,721,Accommodation,8428,1012
+2023-02-01,Monroe,721,Accommodation,8523,1012
+2023-03-01,Monroe,721,Accommodation,8569,1012
+2023-04-01,Monroe,721,Accommodation,8663,988
+2023-05-01,Monroe,721,Accommodation,8378,988
+2023-06-01,Monroe,721,Accommodation,8374,988
+2023-07-01,Monroe,721,Accommodation,8256,896
+2023-08-01,Monroe,721,Accommodation,8127,896
+2023-09-01,Monroe,721,Accommodation,8128,896
+2023-10-01,Monroe,721,Accommodation,8077,974
+2023-11-01,Monroe,721,Accommodation,8698,974
+2023-12-01,Monroe,721,Accommodation,8819,974
+2024-01-01,Monroe,721,Accommodation,8922,1022
+2024-02-01,Monroe,721,Accommodation,9098,1022
+2024-03-01,Monroe,721,Accommodation,9116,1022
+2024-04-01,Monroe,721,Accommodation,9091,988
+2024-05-01,Monroe,721,Accommodation,9025,988
+2024-06-01,Monroe,721,Accommodation,8983,988
+2024-07-01,Monroe,721,Accommodation,8754,916
+2024-08-01,Monroe,721,Accommodation,8634,916
+2024-09-01,Monroe,721,Accommodation,8504,916
+2024-10-01,Monroe,721,Accommodation,8575,983
+2024-11-01,Monroe,721,Accommodation,9079,983
+2024-12-01,Monroe,721,Accommodation,9341,983
+2025-01-01,Monroe,721,Accommodation,8973,1003
+2025-02-01,Monroe,721,Accommodation,9067,1003
+2025-03-01,Monroe,721,Accommodation,9112,1003
+2025-04-01,Monroe,721,Accommodation,9067,1028
+2025-05-01,Monroe,721,Accommodation,8925,1028
+2025-06-01,Monroe,721,Accommodation,8801,1028
+2025-07-01,Monroe,721,Accommodation,8747,982
+2025-08-01,Monroe,721,Accommodation,8556,982
+2025-09-01,Monroe,721,Accommodation,8289,982
+2025-10-01,Monroe,721,Accommodation,8442,1066
+2025-11-01,Monroe,721,Accommodation,8928,1066
+2025-12-01,Monroe,721,Accommodation,9014,1066
+2026-01-01,Monroe,721,Accommodation,8862,1117
+2026-02-01,Monroe,721,Accommodation,8879,1117
+2026-03-01,Monroe,721,Accommodation,9011,1117
+2014-01-01,Monroe,722,Food services and drinking places,6746,474
+2014-02-01,Monroe,722,Food services and drinking places,6934,474
+2014-03-01,Monroe,722,Food services and drinking places,7066,474
+2014-04-01,Monroe,722,Food services and drinking places,7255,470
+2014-05-01,Monroe,722,Food services and drinking places,7094,470
+2014-06-01,Monroe,722,Food services and drinking places,6900,470
+2014-07-01,Monroe,722,Food services and drinking places,6830,459
+2014-08-01,Monroe,722,Food services and drinking places,6738,459
+2014-09-01,Monroe,722,Food services and drinking places,6354,459
+2014-10-01,Monroe,722,Food services and drinking places,6525,439
+2014-11-01,Monroe,722,Food services and drinking places,6659,439
+2014-12-01,Monroe,722,Food services and drinking places,6923,439
+2015-01-01,Monroe,722,Food services and drinking places,7195,514
+2015-02-01,Monroe,722,Food services and drinking places,7341,514
+2015-03-01,Monroe,722,Food services and drinking places,7465,514
+2015-04-01,Monroe,722,Food services and drinking places,7322,487
+2015-05-01,Monroe,722,Food services and drinking places,7294,487
+2015-06-01,Monroe,722,Food services and drinking places,7182,487
+2015-07-01,Monroe,722,Food services and drinking places,7056,484
+2015-08-01,Monroe,722,Food services and drinking places,7053,484
+2015-09-01,Monroe,722,Food services and drinking places,6825,484
+2015-10-01,Monroe,722,Food services and drinking places,7084,515
+2015-11-01,Monroe,722,Food services and drinking places,7322,515
+2015-12-01,Monroe,722,Food services and drinking places,7417,515
+2016-01-01,Monroe,722,Food services and drinking places,7665,513
+2016-02-01,Monroe,722,Food services and drinking places,7837,513
+2016-03-01,Monroe,722,Food services and drinking places,8005,513
+2016-04-01,Monroe,722,Food services and drinking places,7818,532
+2016-05-01,Monroe,722,Food services and drinking places,7659,532
+2016-06-01,Monroe,722,Food services and drinking places,7464,532
+2016-07-01,Monroe,722,Food services and drinking places,7492,533
+2016-08-01,Monroe,722,Food services and drinking places,7499,533
+2016-09-01,Monroe,722,Food services and drinking places,7046,533
+2016-10-01,Monroe,722,Food services and drinking places,7165,478
+2016-11-01,Monroe,722,Food services and drinking places,7336,478
+2016-12-01,Monroe,722,Food services and drinking places,7423,478
+2017-01-01,Monroe,722,Food services and drinking places,7517,534
+2017-02-01,Monroe,722,Food services and drinking places,7600,534
+2017-03-01,Monroe,722,Food services and drinking places,7691,534
+2017-04-01,Monroe,722,Food services and drinking places,7706,525
+2017-05-01,Monroe,722,Food services and drinking places,7613,525
+2017-06-01,Monroe,722,Food services and drinking places,7477,525
+2017-07-01,Monroe,722,Food services and drinking places,7318,496
+2017-08-01,Monroe,722,Food services and drinking places,7291,496
+2017-09-01,Monroe,722,Food services and drinking places,4927,496
+2017-10-01,Monroe,722,Food services and drinking places,5867,474
+2017-11-01,Monroe,722,Food services and drinking places,6299,474
+2017-12-01,Monroe,722,Food services and drinking places,6472,474
+2018-01-01,Monroe,722,Food services and drinking places,6704,551
+2018-02-01,Monroe,722,Food services and drinking places,6854,551
+2018-03-01,Monroe,722,Food services and drinking places,6920,551
+2018-04-01,Monroe,722,Food services and drinking places,6952,557
+2018-05-01,Monroe,722,Food services and drinking places,6879,557
+2018-06-01,Monroe,722,Food services and drinking places,6828,557
+2018-07-01,Monroe,722,Food services and drinking places,6823,540
+2018-08-01,Monroe,722,Food services and drinking places,6803,540
+2018-09-01,Monroe,722,Food services and drinking places,6276,540
+2018-10-01,Monroe,722,Food services and drinking places,6586,527
+2018-11-01,Monroe,722,Food services and drinking places,6713,527
+2018-12-01,Monroe,722,Food services and drinking places,6886,527
+2019-01-01,Monroe,722,Food services and drinking places,7095,589
+2019-02-01,Monroe,722,Food services and drinking places,7201,589
+2019-03-01,Monroe,722,Food services and drinking places,7302,589
+2019-04-01,Monroe,722,Food services and drinking places,7363,581
+2019-05-01,Monroe,722,Food services and drinking places,7264,581
+2019-06-01,Monroe,722,Food services and drinking places,7140,581
+2019-07-01,Monroe,722,Food services and drinking places,7179,565
+2019-08-01,Monroe,722,Food services and drinking places,7133,565
+2019-09-01,Monroe,722,Food services and drinking places,6585,565
+2019-10-01,Monroe,722,Food services and drinking places,7003,539
+2019-11-01,Monroe,722,Food services and drinking places,7200,539
+2019-12-01,Monroe,722,Food services and drinking places,7275,539
+2020-01-01,Monroe,722,Food services and drinking places,7396,608
+2020-02-01,Monroe,722,Food services and drinking places,7464,608
+2020-03-01,Monroe,722,Food services and drinking places,7338,608
+2020-04-01,Monroe,722,Food services and drinking places,3264,521
+2020-05-01,Monroe,722,Food services and drinking places,4743,521
+2020-06-01,Monroe,722,Food services and drinking places,5801,521
+2020-07-01,Monroe,722,Food services and drinking places,5980,592
+2020-08-01,Monroe,722,Food services and drinking places,5948,592
+2020-09-01,Monroe,722,Food services and drinking places,5862,592
+2020-10-01,Monroe,722,Food services and drinking places,6428,604
+2020-11-01,Monroe,722,Food services and drinking places,6409,604
+2020-12-01,Monroe,722,Food services and drinking places,6596,604
+2021-01-01,Monroe,722,Food services and drinking places,6667,656
+2021-02-01,Monroe,722,Food services and drinking places,6862,656
+2021-03-01,Monroe,722,Food services and drinking places,7071,656
+2021-04-01,Monroe,722,Food services and drinking places,7294,743
+2021-05-01,Monroe,722,Food services and drinking places,7237,743
+2021-06-01,Monroe,722,Food services and drinking places,7270,743
+2021-07-01,Monroe,722,Food services and drinking places,7255,715
+2021-08-01,Monroe,722,Food services and drinking places,7118,715
+2021-09-01,Monroe,722,Food services and drinking places,6801,715
+2021-10-01,Monroe,722,Food services and drinking places,7215,733
+2021-11-01,Monroe,722,Food services and drinking places,7442,733
+2021-12-01,Monroe,722,Food services and drinking places,7524,733
+2022-01-01,Monroe,722,Food services and drinking places,7500,736
+2022-02-01,Monroe,722,Food services and drinking places,7590,736
+2022-03-01,Monroe,722,Food services and drinking places,7750,736
+2022-04-01,Monroe,722,Food services and drinking places,7815,754
+2022-05-01,Monroe,722,Food services and drinking places,7746,754
+2022-06-01,Monroe,722,Food services and drinking places,7737,754
+2022-07-01,Monroe,722,Food services and drinking places,7674,788
+2022-08-01,Monroe,722,Food services and drinking places,7609,788
+2022-09-01,Monroe,722,Food services and drinking places,7160,788
+2022-10-01,Monroe,722,Food services and drinking places,7360,702
+2022-11-01,Monroe,722,Food services and drinking places,7616,702
+2022-12-01,Monroe,722,Food services and drinking places,7767,702
+2023-01-01,Monroe,722,Food services and drinking places,7857,801
+2023-02-01,Monroe,722,Food services and drinking places,7920,801
+2023-03-01,Monroe,722,Food services and drinking places,8035,801
+2023-04-01,Monroe,722,Food services and drinking places,7922,764
+2023-05-01,Monroe,722,Food services and drinking places,7860,764
+2023-06-01,Monroe,722,Food services and drinking places,7879,764
+2023-07-01,Monroe,722,Food services and drinking places,7780,744
+2023-08-01,Monroe,722,Food services and drinking places,7763,744
+2023-09-01,Monroe,722,Food services and drinking places,7110,744
+2023-10-01,Monroe,722,Food services and drinking places,7403,719
+2023-11-01,Monroe,722,Food services and drinking places,7680,719
+2023-12-01,Monroe,722,Food services and drinking places,7870,719
+2024-01-01,Monroe,722,Food services and drinking places,8187,813
+2024-02-01,Monroe,722,Food services and drinking places,8214,813
+2024-03-01,Monroe,722,Food services and drinking places,8409,813
+2024-04-01,Monroe,722,Food services and drinking places,8343,783
+2024-05-01,Monroe,722,Food services and drinking places,8316,783
+2024-06-01,Monroe,722,Food services and drinking places,8206,783
+2024-07-01,Monroe,722,Food services and drinking places,8047,755
+2024-08-01,Monroe,722,Food services and drinking places,7875,755
+2024-09-01,Monroe,722,Food services and drinking places,7208,755
+2024-10-01,Monroe,722,Food services and drinking places,7538,736
+2024-11-01,Monroe,722,Food services and drinking places,7876,736
+2024-12-01,Monroe,722,Food services and drinking places,8135,736
+2025-01-01,Monroe,722,Food services and drinking places,8209,818
+2025-02-01,Monroe,722,Food services and drinking places,8387,818
+2025-03-01,Monroe,722,Food services and drinking places,8527,818
+2025-04-01,Monroe,722,Food services and drinking places,8322,805
+2025-05-01,Monroe,722,Food services and drinking places,8213,805
+2025-06-01,Monroe,722,Food services and drinking places,8046,805
+2025-07-01,Monroe,722,Food services and drinking places,7991,789
+2025-08-01,Monroe,722,Food services and drinking places,7828,789
+2025-09-01,Monroe,722,Food services and drinking places,7244,789
+2025-10-01,Monroe,722,Food services and drinking places,7607,772
+2025-11-01,Monroe,722,Food services and drinking places,7831,772
+2025-12-01,Monroe,722,Food services and drinking places,8117,772
+2026-01-01,Monroe,722,Food services and drinking places,8151,873
+2026-02-01,Monroe,722,Food services and drinking places,8318,873
+2026-03-01,Monroe,722,Food services and drinking places,8410,873

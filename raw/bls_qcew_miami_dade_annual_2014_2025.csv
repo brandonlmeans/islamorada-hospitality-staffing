@@ -1,0 +1,97 @@
+year,industry_code,industry,establishments,annual_avg_employment,avg_weekly_wage_usd
+2014,all,All industries (all ownerships),93617,1046237,940
+2014,10,All private industries,93276,912472,917
+2014,1026,Leisure and hospitality,7127,128638,530
+2014,72,Accommodation and food services,5875,115048,469
+2014,721,Accommodation,538,28926,630
+2014,7211,Traveler accommodation (hotels),519,28871,630
+2014,722,Food services and drinking places,5337,86122,415
+2014,7225,Restaurants,4672,75969,407
+2015,all,All industries (all ownerships),93534,1079316,972
+2015,10,All private industries,93193,945681,950
+2015,1026,Leisure and hospitality,6982,133472,566
+2015,72,Accommodation and food services,5729,119434,492
+2015,721,Accommodation,534,30873,667
+2015,7211,Traveler accommodation (hotels),514,30825,667
+2015,722,Food services and drinking places,5196,88561,432
+2015,7225,Restaurants,4562,78540,423
+2016,all,All industries (all ownerships),95493,1107359,986
+2016,10,All private industries,95153,972056,963
+2016,1026,Leisure and hospitality,7155,139642,581
+2016,72,Accommodation and food services,5825,124727,502
+2016,721,Accommodation,557,32059,680
+2016,7211,Traveler accommodation (hotels),536,32002,681
+2016,722,Food services and drinking places,5268,92667,441
+2016,7225,Restaurants,4607,81905,431
+2017,all,All industries (all ownerships),97094,1122550,1018
+2017,10,All private industries,96750,985879,996
+2017,1026,Leisure and hospitality,7245,139837,619
+2017,72,Accommodation and food services,5902,125011,518
+2017,721,Accommodation,561,31602,692
+2017,7211,Traveler accommodation (hotels),544,31544,692
+2017,722,Food services and drinking places,5341,93409,460
+2017,7225,Restaurants,4680,82784,451
+2018,all,All industries (all ownerships),99022,1144432,1054
+2018,10,All private industries,98681,1007239,1032
+2018,1026,Leisure and hospitality,7370,141852,629
+2018,72,Accommodation and food services,6010,125869,545
+2018,721,Accommodation,563,30896,735
+2018,7211,Traveler accommodation (hotels),545,30822,735
+2018,722,Food services and drinking places,5447,94974,483
+2018,7225,Restaurants,4774,84148,474
+2019,all,All industries (all ownerships),101977,1164271,1089
+2019,10,All private industries,101640,1026287,1067
+2019,1026,Leisure and hospitality,7580,144360,644
+2019,72,Accommodation and food services,6177,127860,563
+2019,721,Accommodation,592,32548,743
+2019,7211,Traveler accommodation (hotels),574,32468,744
+2019,722,Food services and drinking places,5585,95312,502
+2019,7225,Restaurants,4896,84788,489
+2020,all,All industries (all ownerships),106849,1076579,1172
+2020,10,All private industries,106518,941084,1147
+2020,1026,Leisure and hospitality,7824,104754,681
+2020,72,Accommodation and food services,6321,92392,558
+2020,721,Accommodation,623,19275,785
+2020,7211,Traveler accommodation (hotels),605,19214,786
+2020,722,Food services and drinking places,5698,73117,498
+2020,7225,Restaurants,4962,66348,483
+2021,all,All industries (all ownerships),114121,1123196,1281
+2021,10,All private industries,113793,989515,1266
+2021,1026,Leisure and hospitality,8349,121202,786
+2021,72,Accommodation and food services,6721,107052,684
+2021,721,Accommodation,659,21397,900
+2021,7211,Traveler accommodation (hotels),642,21328,901
+2021,722,Food services and drinking places,6062,85655,630
+2021,7225,Restaurants,5222,77102,612
+2022,all,All industries (all ownerships),119151,1190317,1376
+2022,10,All private industries,118833,1056714,1365
+2022,1026,Leisure and hospitality,8513,136967,851
+2022,72,Accommodation and food services,6824,120476,749
+2022,721,Accommodation,672,25393,991
+2022,7211,Traveler accommodation (hotels),655,25337,992
+2022,722,Food services and drinking places,6152,95083,685
+2022,7225,Restaurants,5284,84709,664
+2023,all,All industries (all ownerships),122997,1234673,1427
+2023,10,All private industries,122688,1098806,1415
+2023,1026,Leisure and hospitality,8761,145879,888
+2023,72,Accommodation and food services,6966,127817,775
+2023,721,Accommodation,700,28314,1024
+2023,7211,Traveler accommodation (hotels),679,27814,1021
+2023,722,Food services and drinking places,6266,99503,704
+2023,7225,Restaurants,5376,88373,689
+2024,all,All industries (all ownerships),123309,1257569,1492
+2024,10,All private industries,122998,1119635,1481
+2024,1026,Leisure and hospitality,8933,151454,933
+2024,72,Accommodation and food services,7042,132352,798
+2024,721,Accommodation,696,29655,1041
+2024,7211,Traveler accommodation (hotels),672,29136,1038
+2024,722,Food services and drinking places,6346,102697,728
+2024,7225,Restaurants,5479,90952,714
+2025,all,All industries (all ownerships),122558,1276535,1573
+2025,10,All private industries,122238,1138710,1565
+2025,1026,Leisure and hospitality,8880,152285,968
+2025,72,Accommodation and food services,6931,132250,835
+2025,721,Accommodation,687,29843,1094
+2025,7211,Traveler accommodation (hotels),664,29349,1091
+2025,722,Food services and drinking places,6244,102407,760
+2025,7225,Restaurants,5404,90694,745
